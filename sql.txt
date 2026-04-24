@@ -1,0 +1,33 @@
+################# Migration from LOCAL to DEV ##############################
+
+Change 1 - Date - DONE / DUE
+
+################# Migration from DEV to PROD ##############################
+
+Change 1 - Date - DONE / DUE
+
+#########################################################################
+
+
+Query No 1.1
+CREATE TABLE degree (
+    d_id INT PRIMARY KEY AUTO_INCREMENT,
+    degree_name VARCHAR(255) NOT NULL,
+    stream_id VARCHAR(100),
+    isactive TINYINT(1) DEFAULT 1,
+    created_on TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    updated_on TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+    create_by VARCHAR(100) DEFAULT 'admin'
+);
+
+CREATE TABLE degree (
+    d_id INT PRIMARY KEY AUTO_INCREMENT,
+    degree_name VARCHAR(255) NOT NULL,
+    stream_id VARCHAR(100),
+    isactive TINYINT(1) DEFAULT 1,
+    created_on TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    updated_on TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+    create_by VARCHAR(100) DEFAULT 'admin'
+);
+
+// CHANGES DONE IN ALL DBs
